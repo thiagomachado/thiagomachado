@@ -35,8 +35,8 @@ Here are some ideas to get you started:
 <div align="center">  
     <img src="https://streak-stats.demolab.com?user=thiagomachado&theme=shadow-blue&hide_border=true&date_format=j%20M%5B%20Y%5D&card_width=500" alt="Git Streak Status" />
     <a href="https://github.com/anuraghazra/github-readme-stats">
-      <img alt="Thiago's Top Languages" src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=thiagomachado&count_private=true&langs_count=10&include_all_commits=true&count_private=true&layout=compact&theme=shadow_blue&hide_border=true" height="192px"/>
-  </a>
+      <img alt="Thiago's Top Languages" src="./profile/top-langs.svg" height="192px"/>
+    </a>
   <br>  
 </div>
     
@@ -45,8 +45,7 @@ Here are some ideas to get you started:
 <hr>
 
 <div align="center"> 
-  <p>Visitor count</p>
-  <img src="https://profile-counter.deno.dev/:thiagomachado:/count.svg" alt="Key:: Visitor's Count" />
+  <img src="https://komarev.com/ghpvc/?username=thiagomachado&color=4493F8&style=flat-square&label=Visitors" alt="Visitor count" />
 </div>
 <br>
 <hr>
